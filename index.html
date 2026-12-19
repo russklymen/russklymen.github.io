@@ -69,6 +69,14 @@
   section { display: grid; gap: 1.25rem; }
   section > h2.eyebrow { color: var(--accent); }
 
+  #launchdesk { scroll-margin-top: 2rem; }
+  #launchdesk .row { border-top: 1px solid var(--line); }
+  #launchdesk h3 { font-size: 1.5rem; }
+  .project-copy { display: grid; gap: 0.65rem; }
+  .project-copy .mono { color: var(--muted); }
+  .project-links { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1.25rem; font-weight: 500; }
+  .project-links a:first-child { background: var(--accent-soft); padding: 0.45rem 0.85rem; border-radius: 3px; }
+
   /* Hero */
   header { display: grid; gap: 1.4rem; }
   h1 { font-size: clamp(2.6rem, 7.5vw, 4rem); font-weight: 700; line-height: 1; letter-spacing: -0.02em; }
@@ -231,6 +239,18 @@
       <li><span class="nowrap">German (pre-intermediate)</span> · <span class="nowrap">Arabic · Japanese (beginner)</span></li>
     </ul>
   </header>
+
+  <section id="launchdesk" aria-labelledby="project-title">
+    <h2 class="eyebrow" id="project-title">Featured project</h2>
+    <div class="row">
+      <h3 class="row-label">LaunchDesk<small>4R Labs</small></h3>
+      <div class="project-copy">
+        <p>After go-live, hotel staff still need quick answers during a shift. I built LaunchDesk so they can ask questions in plain English. The AI assistant cites the exact passage and page in the hotel handbook. When the evidence is unclear, it sends the question to a colleague for review.</p>
+        <p class="mono">Python · FastAPI · SQLite</p>
+        <p class="project-links"><a href="./launchdesk.html">Try the demo</a><a href="https://github.com/russklymen/4rlabs-launchdesk-ai">View on GitHub</a></p>
+      </div>
+    </div>
+  </section>
 
   <section aria-labelledby="flow-title">
     <h2 id="flow-title" class="eyebrow">Flows I build</h2>
